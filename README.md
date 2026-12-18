@@ -39,3 +39,8 @@ The animation illustrates the progressive development of facial features through
 - [Rendered Notebook](https://mirabelleding.github.io/DCGAN-Human-Face/)
 
 *Note: Due to its large file size, the original Jupyter notebook cannot be rendered directly on GitHub. The rendered version preserves the code, training progression, and saved outputs for viewing.*
+
+## Related Repositories
+
+- [Deep-Learning-Compilation](https://github.com/mirabelleding/Deep-Learning-Compilation) — Neural network architectures, hyperparameter optimization and performance evaluation.
+- [Ensemble-Learning-Dota-2](https://github.com/mirabelleding/Ensemble-Learning-Dota-2) — Heterogeneous ensemble learning for match outcome prediction.
